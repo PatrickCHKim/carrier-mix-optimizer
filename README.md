@@ -1,6 +1,6 @@
 # European EV Battery Carrier & Contract-Mix Optimizer (ADR Class 9)
 
-> **Live App:** `[Coming soon — add Streamlit Community Cloud URL here]`
+> **Live App:** `[https://ev-battery-carrier-optimizer.streamlit.app/]`
 
 An interactive decision-support tool for European EV battery freight procurement (**ADR 2025 Class 9, UN 3480**). It optimizes weekly Full-Truckload (FTL) carrier contract awards and lane allocations across six gigafactory-to-OEM and reverse-logistics corridors under demand uncertainty, balancing freight spend, spot-market volatility, minimum-volume commitments, and single-carrier concentration risk.
 
