@@ -1,0 +1,7 @@
+lane_id,origin,destination,distance_km,cargo_type,un_number,required_adr_tier,spot_rate_eur_per_ftl,spot_weekly_cap_ftl
+RTM-SZG,Rotterdam (NL),Salzgitter (DE),470,ev_cells_new,UN 3480,adr_standard,1650.0,14
+WRO-MUC,Wrocław (PL),Munich (DE),710,ev_modules_new,UN 3480,adr_standard,2280.0,12
+ANR-DAI,Antwerp (BE),Douai (FR),175,ev_cells_new,UN 3480,adr_standard,920.0,12
+KOM-STR,Komárom (HU),Stuttgart (DE),790,ev_packs_new,UN 3480,adr_standard,2490.0,10
+GOT-BRE,Gothenburg (SE),Bremen (DE),740,ev_cells_new,UN 3480,adr_standard,2420.0,8
+MUC-DUI,Munich (DE),Duisburg (DE),605,ev_packs_damaged,UN 3480,adr_specialist,3650.0,3

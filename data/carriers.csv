@@ -1,0 +1,27 @@
+carrier_id,carrier_name,adr_tier,lane_id,contract_rate_eur_per_ftl,lane_weekly_cap_ftl,network_weekly_cap_ftl,min_weekly_commit_ftl,shortfall_penalty_eur_per_ftl
+CAR-BUDGET-GEN,EuroBudget General Freight,non_adr,RTM-SZG,980.0,30,80,10,200.0
+CAR-BUDGET-GEN,EuroBudget General Freight,non_adr,WRO-MUC,1350.0,25,80,10,200.0
+CAR-BUDGET-GEN,EuroBudget General Freight,non_adr,ANR-DAI,540.0,25,80,10,200.0
+CAR-BUDGET-GEN,EuroBudget General Freight,non_adr,MUC-DUI,1450.0,12,80,10,200.0
+CAR-RHEIN-ADR,RheinLogistik ADR,adr_standard,RTM-SZG,1240.0,30,95,32,420.0
+CAR-RHEIN-ADR,RheinLogistik ADR,adr_standard,WRO-MUC,1740.0,24,95,32,420.0
+CAR-RHEIN-ADR,RheinLogistik ADR,adr_standard,ANR-DAI,680.0,22,95,32,420.0
+CAR-RHEIN-ADR,RheinLogistik ADR,adr_standard,KOM-STR,1920.0,20,95,32,420.0
+CAR-RHEIN-ADR,RheinLogistik ADR,adr_standard,GOT-BRE,1940.0,14,95,32,420.0
+CAR-ELBE-ADR,ElbeVolt Transport,adr_standard,RTM-SZG,1340.0,18,48,14,360.0
+CAR-ELBE-ADR,ElbeVolt Transport,adr_standard,WRO-MUC,1860.0,14,48,14,360.0
+CAR-ELBE-ADR,ElbeVolt Transport,adr_standard,ANR-DAI,740.0,14,48,14,360.0
+CAR-ELBE-ADR,ElbeVolt Transport,adr_standard,GOT-BRE,1880.0,12,48,14,360.0
+CAR-DANUBE-ADR,DanubeCell Freight,adr_standard,RTM-SZG,1390.0,14,42,12,340.0
+CAR-DANUBE-ADR,DanubeCell Freight,adr_standard,WRO-MUC,1790.0,18,42,12,340.0
+CAR-DANUBE-ADR,DanubeCell Freight,adr_standard,KOM-STR,1870.0,16,42,12,340.0
+CAR-DANUBE-ADR,DanubeCell Freight,adr_standard,MUC-DUI,2150.0,8,42,12,340.0
+CAR-NORDIC-ADR,NordicGrid ADR,adr_standard,RTM-SZG,1420.0,12,32,8,310.0
+CAR-NORDIC-ADR,NordicGrid ADR,adr_standard,ANR-DAI,760.0,12,32,8,310.0
+CAR-NORDIC-ADR,NordicGrid ADR,adr_standard,GOT-BRE,1910.0,12,32,8,310.0
+CAR-THERM-SPEC,ThermoShield Battery Logistics,adr_specialist,MUC-DUI,2850.0,6,20,4,550.0
+CAR-THERM-SPEC,ThermoShield Battery Logistics,adr_specialist,WRO-MUC,2040.0,8,20,4,550.0
+CAR-THERM-SPEC,ThermoShield Battery Logistics,adr_specialist,KOM-STR,2180.0,8,20,4,550.0
+CAR-SAFE-SPEC,SafePack Reverse ADR,adr_specialist,MUC-DUI,3050.0,5,18,3,520.0
+CAR-SAFE-SPEC,SafePack Reverse ADR,adr_specialist,RTM-SZG,1490.0,6,18,3,520.0
+CAR-SAFE-SPEC,SafePack Reverse ADR,adr_specialist,ANR-DAI,820.0,6,18,3,520.0
