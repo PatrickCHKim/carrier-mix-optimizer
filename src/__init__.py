@@ -1,5 +1,13 @@
 """European EV Battery ADR Class 9 Carrier & Contract-Mix Optimizer."""
 
+from src.ai_memo import (
+    MODEL_CHAIN,
+    MemoResult,
+    build_summary_payload,
+    generate_deterministic_memo,
+    generate_executive_memo,
+    generate_live_ai_memo,
+)
 from src.baseline import (
     FeasibilityIssue,
     FeasibilityReport,
@@ -39,6 +47,8 @@ __all__ = [
     "EXPECTED_UN_NUMBER",
     "FeasibilityIssue",
     "FeasibilityReport",
+    "MODEL_CHAIN",
+    "MemoResult",
     "OptimizationResult",
     "REQUIRED_LANE_ADR_TIERS",
     "SingleCarrierBaselineResult",
@@ -46,8 +56,12 @@ __all__ = [
     "VALID_ADR_TIERS",
     "VALID_SCENARIOS",
     "apply_scenario_adjustments",
+    "build_summary_payload",
     "compute_single_carrier_baseline",
     "compute_spot_baseline",
+    "generate_deterministic_memo",
+    "generate_executive_memo",
+    "generate_live_ai_memo",
     "is_carrier_eligible",
     "load_dataset",
     "normalize_adr_tier",
